@@ -1,0 +1,91 @@
+/* Deep Dark Medical Theme */
+.stApp {
+    background-color: #0b1120; /* Deep navy */
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Force Global Text Colors to Light Gray */
+.stApp, .stApp p, .stApp label, .stMarkdown p {
+    color: #94a3b8 !important; 
+}
+
+h1 {
+    color: #f8fafc !important;
+    font-weight: 800;
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #e2e8f0 !important;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+hr {
+    border-color: #1e293b;
+}
+
+/* Glassmorphism Dark Sliders */
+.stSlider {
+    background: rgba(30, 41, 59, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 15px 20px;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+}
+
+div[data-baseweb="slider"] {
+    margin-top: 10px;
+}
+
+/* Neon Cyan Tech Button */
+.stButton > button {
+    width: 100%;
+    background: transparent;
+    color: #22d3ee !important; /* Neon Cyan */
+    border: 2px solid #22d3ee;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.1);
+}
+
+.stButton > button:hover {
+    background: rgba(34, 211, 238, 0.1);
+    box-shadow: 0 0 25px rgba(34, 211, 238, 0.3);
+    transform: translateY(-2px);
+}
+
+.stButton > button:active {
+    transform: translateY(0px);
+}
+
+/* High Contrast Alert Cards */
+.stSuccess {
+    background: rgba(16, 185, 129, 0.1);
+    border-left: 5px solid #10b981;
+    color: #ffffff !important;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.stError {
+    background: rgba(239, 68, 68, 0.1);
+    border-left: 5px solid #ef4444;
+    color: #ffffff !important;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Ensure text inside alerts pops */
+.stSuccess h3, .stError h3, .stSuccess strong, .stError strong {
+    color: #ffffff !important;
+}
